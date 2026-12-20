@@ -5,7 +5,6 @@ import Experience from "./components/Experience.tsx";
 import Education from "./components/Education.tsx";
 import Skill from "./components/Skill.tsx";
 import Work from "./components/Work.tsx";
-import Review from "./components/Review.tsx";
 import Contact from "./components/Contact.tsx";
 import Footer from "./components/Footer.tsx";
 
@@ -43,7 +42,6 @@ const App = () => {
                 <Education/>
                 <Skill/>
                 <Work/>
-                <Review/>
                 <Contact/>
             </main>
             <Footer/>

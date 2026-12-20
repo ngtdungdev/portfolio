@@ -114,14 +114,14 @@ const Skill = () => {
             <div className="container">
                 <h2
                     id="skills-title"
-                    className="mb-8 text-center font-mono text-3xl font-bold text-emerald-400 underline underline-offset-4 reveal-up"
+                    className="mb-8 text-center font-mono text-3xl font-bold text-sky-400 underline underline-offset-4 reveal-up"
                 >
                     Skills
                 </h2>
                 <div className="relative pl-11">
                     <div
                         aria-hidden="true"
-                        className="absolute left-[11px] top-3 bottom-3 w-px bg-emerald-400/70"
+                        className="absolute left-[11px] top-3 bottom-3 w-px bg-sky-400/70"
                     />
                     <div className="space-y-3">
                         {skillCategories.map(({id, label, skills}) => (
@@ -130,7 +130,7 @@ const Skill = () => {
                                     aria-hidden="true"
                                     className="absolute left-[-44px] top-2 z-10 grid size-6 place-items-center rounded-full bg-zinc-50"
                                 >
-                                    <span className="size-3 rounded-full bg-emerald-400" />
+                                    <span className="size-3 rounded-full bg-sky-400" />
                                 </div>
                                 <article
                                     aria-labelledby={`skill-category-${id}`}
@@ -159,10 +159,10 @@ const Skill = () => {
                                                                 isSelected ? null : {category: id, name},
                                                             )
                                                         }
-                                                        className={`grid size-14 place-items-center rounded-xl transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400 ${
+                                                        className={`grid size-14 place-items-center rounded-xl transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 ${
                                                             isSelected
-                                                                ? 'scale-105 bg-emerald-400/15 ring-2 ring-emerald-400 shadow-[0_0_16px_rgba(52,211,153,0.28)]'
-                                                                : 'bg-zinc-900/20 ring-1 ring-zinc-50/10 hover:scale-105 hover:bg-emerald-400/5 hover:ring-emerald-400/70'
+                                                                ? 'scale-105 bg-sky-400/15 ring-2 ring-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.28)]'
+                                                                : 'bg-zinc-900/20 ring-1 ring-zinc-50/10 hover:scale-105 hover:bg-sky-400/5 hover:ring-sky-400/70'
                                                         }`}
                                                     >
                                                         <img
@@ -188,7 +188,7 @@ const Skill = () => {
                                         <p
                                             key={`${id}-${selectedSkill.name}`}
                                             aria-live="polite"
-                                            className="skill-name-reveal mt-3 w-fit rounded-lg bg-emerald-400/10 px-3 py-1 text-sm font-medium text-emerald-300"
+                                            className="skill-name-reveal mt-3 w-fit rounded-lg bg-sky-400/10 px-3 py-1 text-sm font-medium text-sky-400"
                                         >
                                             {selectedSkill.name}
                                         </p>

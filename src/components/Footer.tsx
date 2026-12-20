@@ -22,23 +22,19 @@ const sitemap = [
 const socials = [
     {
         label: 'GitHub',
-        href: 'https://www.github.com/codewithsadee-org'
+        href: 'https://github.com/ngtdungdev'
     },
     {
         label: 'LinkedIn',
-        href: 'https://www.linkedin.com/in/codewithsadee'
+        href: 'https://www.linkedin.com/in/ngtdungdev/'
     },
     {
-        label: 'Twitter X',
-        href: 'https://x.com/codewithsadee_'
+        label: 'Hugging Face',
+        href: 'https://huggingface.co/Dungvx123'
     },
     {
-        label: 'Instagram',
-        href: 'https://www.instagram.com/codewithsadee'
-    },
-    {
-        label: 'CodePen',
-        href: 'https://codepen.io/codewithsadee'
+        label: 'Google Developer Program',
+        href: 'https://g.dev/ngtdungdev'
     }
 ];
 
@@ -70,7 +66,7 @@ const Footer = () => {
                             <ul>{
                                 socials.map(({label, href}, key) => (
                                     <li key={key}>
-                                        <a href={href} target="_blank" className="block text-sm text-zinc-400 py-1 transition-colors hover:text-zinc-200 reveal-up">{label}</a>
+                                        <a href={href} target="_blank" rel="noreferrer" className="block text-sm text-zinc-400 py-1 transition-colors hover:text-zinc-200 reveal-up">{label}</a>
                                     </li>
                                 ))}
                             </ul>
