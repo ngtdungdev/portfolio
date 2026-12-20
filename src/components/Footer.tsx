@@ -2,24 +2,20 @@ import {ButtonPrimary} from "./Button.tsx";
 
 const sitemap = [
     {
-        label: 'Home',
-        href: '#home'
+        label: 'Experience',
+        href: '#experience'
     },
     {
-        label: 'About',
-        href: '#about'
+        label: 'Education',
+        href: '#education'
     },
     {
-        label: 'Work',
-        href: '#work'
+        label: 'Skills',
+        href: '#skills'
     },
     {
-        label: 'Reviews',
-        href: '#reviews'
-    },
-    {
-        label: 'Contact me',
-        href: '#contact'
+        label: 'Projects',
+        href: '#projects'
     }
 ];
 

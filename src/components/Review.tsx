@@ -1,5 +1,3 @@
-// @ts-ignore
-import React from 'react';
 import ReviewCard from "./ReviewCard.tsx";
 const reviews = [
     {

@@ -1,6 +1,8 @@
 import Header from "./components/Header.tsx";
 import Hero from "./components/Hero.tsx";
 import About from "./components/About.tsx";
+import Experience from "./components/Experience.tsx";
+import Education from "./components/Education.tsx";
 import Skill from "./components/Skill.tsx";
 import Work from "./components/Work.tsx";
 import Review from "./components/Review.tsx";
@@ -15,10 +17,8 @@ import {useGSAP} from "@gsap/react";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 const App = () => {
     useGSAP(() => {
-        const elements = gsap.utils.toArray('.reveal-up');
-        console.log(elements);
+        const elements = gsap.utils.toArray<HTMLElement>('.reveal-up');
         elements.forEach((element) => {
-            // @ts-ignore
             gsap.to(element, {
                 scrollTrigger: {
                     trigger: element,
@@ -39,6 +39,8 @@ const App = () => {
             <main>
                 <Hero/>
                 <About/>
+                <Experience/>
+                <Education/>
                 <Skill/>
                 <Work/>
                 <Review/>

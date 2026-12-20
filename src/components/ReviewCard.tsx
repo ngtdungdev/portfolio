@@ -1,15 +1,17 @@
-// @ts-ignore
-import PropTypes from 'prop-types';
-
-// Tạo mảng 5 phần tử đơn giản, không lo vấn đề tham chiếu object
 const ratings = new Array(5);
 ratings.fill({
     icon: 'star',
     style: { fontVariationSettings: '"FILL" 1'}
 });
 
-// @ts-ignore
-const ReviewCard = ({ content, imgSrc, name, company }) => {
+interface ReviewCardProps {
+    content: string;
+    imgSrc: string;
+    name: string;
+    company: string;
+}
+
+const ReviewCard = ({ content, imgSrc, name, company }: ReviewCardProps) => {
     return (
         <div className="bg-zinc-800 p-5 rounded-xl min-w-[320px] flex flex-col lg:min-w-[420px]">
             {/* Khu vực hiển thị 5 sao */}
@@ -34,13 +36,6 @@ const ReviewCard = ({ content, imgSrc, name, company }) => {
             </div>
         </div>
     );
-};
-
-ReviewCard.propTypes = {
-    content: PropTypes.string.isRequired,
-    imgSrc: PropTypes.string.isRequired,
-    name: PropTypes.string.isRequired,
-    company: PropTypes.string.isRequired
 };
 
 export default ReviewCard;

@@ -1,11 +1,16 @@
-// @ts-ignore
-import PropTypes from 'prop-types';
+interface ButtonProps {
+    href?: string;
+    target?: '_self' | '_blank';
+    label: string;
+    icon?: string;
+    classes?: string;
+}
+
 // Primary_Button
-// @ts-ignore
-const ButtonPrimary = ({ href, target = '_self', label, icon, classes = "" }) => {
+const ButtonPrimary = ({ href, target = '_self', label, icon, classes = "" }: ButtonProps) => {
     if (href) {
         return (
-            <a href={href} target={target} className={"btn btn-primary" + classes}>
+            <a href={href} target={target} className={`btn btn-primary ${classes}`}>
                 {label}
                 {icon ? <span className="material-symbols-rounded" aria-hidden="true">
                     {icon}</span> : undefined
@@ -14,7 +19,7 @@ const ButtonPrimary = ({ href, target = '_self', label, icon, classes = "" }) =>
         )
     } else {
         return (
-            <button className={"btn btn-primary" + classes}>
+            <button className={`btn btn-primary ${classes}`}>
                 {label}
                 {icon ? <span className="material-symbols-rounded" aria-hidden="true">
                     {icon}</span> : undefined
@@ -22,22 +27,13 @@ const ButtonPrimary = ({ href, target = '_self', label, icon, classes = "" }) =>
             </button>
         )
     }
-}
-
-ButtonPrimary.propTypes = {
-    label: PropTypes.string.isRequired,
-    href: PropTypes.string,
-    target: PropTypes.string,
-    icon: PropTypes.string,
-    classes: PropTypes.string,
 }
 
 // Outline_Button
-// @ts-ignore
-const ButtonOutline = ({ href, target = '_self', label, icon, classes = "" }) => {
+const ButtonOutline = ({ href, target = '_self', label, icon, classes = "" }: ButtonProps) => {
     if (href) {
         return (
-            <a href={href} target={target} className={"btn btn-outline" + classes}>
+            <a href={href} target={target} className={`btn btn-outline ${classes}`}>
                 {label}
                 {icon ? <span className="material-symbols-rounded" aria-hidden="true">
                     {icon}</span> : undefined
@@ -46,7 +42,7 @@ const ButtonOutline = ({ href, target = '_self', label, icon, classes = "" }) =>
         )
     } else {
         return (
-            <button className={"btn btn-outline" + classes}>
+            <button className={`btn btn-outline ${classes}`}>
                 {label}
                 {icon ? <span className="material-symbols-rounded" aria-hidden="true">
                     {icon}</span> : undefined
@@ -54,14 +50,6 @@ const ButtonOutline = ({ href, target = '_self', label, icon, classes = "" }) =>
             </button>
         )
     }
-}
-
-ButtonOutline.propTypes = {
-    label: PropTypes.string.isRequired,
-    href: PropTypes.string,
-    target: PropTypes.string,
-    icon: PropTypes.string,
-    classes: PropTypes.string,
 }
 
 export {ButtonPrimary, ButtonOutline}
