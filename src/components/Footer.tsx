@@ -16,7 +16,7 @@ const sitemap = [
     {
         label: 'Projects',
         href: '#projects'
-    }
+    },
 ];
 
 const socials = [
